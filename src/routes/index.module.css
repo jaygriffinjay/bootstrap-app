@@ -1,0 +1,6 @@
+@reference "../styles/globals.css";
+
+/* the home page's centered column */
+.page {
+  @apply mx-auto flex max-w-content flex-col gap-flow px-6 py-16;
+}
