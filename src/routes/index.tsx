@@ -13,7 +13,7 @@ function Home() {
 
   return (
     <main className={styles.page}>
-      <H1>bootstrap-app</H1>
+      <H1>react-app-template</H1>
       <Lead>Bun, Vite, React 19, TypeScript 7, Tailwind v4, CSS modules, shadcn on Base UI.</Lead>
       <Paragraph>
         Edit <InlineCode>src/routes/index.tsx</InlineCode> and save to see it update.

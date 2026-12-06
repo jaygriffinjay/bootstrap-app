@@ -1,4 +1,4 @@
-# bootstrap-app
+# react-app-template
 
 A modern starter for client-side React apps.
 
