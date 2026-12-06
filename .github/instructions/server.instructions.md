@@ -6,7 +6,7 @@ paths: ["server/**", "src/lib/trpc.ts"]
 
 # API (tRPC + Zod)
 
-The Bun server in `server/` serves a tRPC router at `/trpc`. In dev, Vite proxies `/trpc` to it; the port is set once in `server/config.ts`. The browser never imports server code.
+The Bun server in `server/` serves a tRPC router at `/trpc`. In dev, Vite proxies `/trpc` to it. Both ports come from one number, `BASE_PORT` in `server/config.ts`: the web app runs on it and the server on the next one up. Each project gets its own base (3200, 3210, 3220, ...) so they never collide; Vite uses `strictPort`, so a taken port is an error, not a silent move. The browser never imports server code.
 
 ## Rules
 
